@@ -1,0 +1,54 @@
+
+
+section
+{background-image: url(Art_and_Artist/background.jpg);
+position: sticky;
+top:0;
+
+
+}
+.nav-toggle
+{display: none;
+border:none;
+font-size: 2rem;
+color:white;
+cursor: pointer;
+}
+.nav-links
+{
+display: flex;
+flex-wrap: wrap;
+gap: 2rem;
+}
+.Artist
+{
+ display: flex;
+ flex-direction: row;
+
+
+margin-top: 5em;
+margin-left: 5em;
+border: 2px;
+border-color: black;
+}
+.Info
+{
+ 
+float: end; 
+font-size: medium;
+font-family: 'Courier New', Courier, monospace;
+
+}
+button{
+color:black}
+ul
+{
+list-style: none;
+display: flex;
+flex-direction: column;
+justify-content: right;
+gap: 1em;
+}
+.nav-links{display:none; flex-direction: column;}
+.nav-links.active{display: flex;}
+.nav-toggle{display: block;}
