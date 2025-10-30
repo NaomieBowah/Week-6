@@ -7,20 +7,22 @@
     <link rel="Stylesheet" href="Style5.css">
 </head>
 <body>
-<button class="nav-toggle" aria-label="toggle navigation">Menu</button>
-    <a href="Index2.html">Home</a>
-    <a href="Artist.html">Artists</a>
-    <a href="Art.html">The Art</a>
-    <a href="Resource.html">Resources</a>
+<nav class="Hamburger">
+    <input type="checkbox" id="menu-toggle"/>
+  	<ul class = "menu">
+	   <li><a href="Index2.html">Home</a></li>
+    	<li><a href="Artist.html">Artists</a></li>
+    	<li><a href="Art.html">The Art</a></li>
+    	<li><a href="Resource.html">Resources</a></li>
+	</ul>
 </nav>
-    <h1>Resources</h1>
-    <div class="Resource"><a href=""></a></div>
-    <div class="Resource"><a href=""></a></div>
-    <div class="Resource"><a href=""></a></div>
-    <footer>&copy;Artistic Void</footer>
+<div class="Resource"><p><a href="madeupwebsite.com">Leo's Studio</a><hr><a href="madeupwebsite.com">West Side Art Studio</a><hr><a href="madeupwebsite.com">Artist Void</a></p></div>
+<div class="Arrow"><img src="Art_and_Artist/ArtResource.jpg" width="40%">
+Art Resources for new Artist. Classes from Mon-Fri</div>
+<footer>&copy;Artistic Void</footer> 
 <script>
     document.querySelector(".nav-toggle").addEventListener("click",()=>
     {document.querySelector(".nav-links").classList.toggle("active");});
-</script>-
+</script>
 </body>
- </html>
+</html>
